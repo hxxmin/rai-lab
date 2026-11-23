@@ -55,8 +55,7 @@ title: "Home"
 <div class="news-section">
     <h4>Latest News</h4>
 
-    {% assign sorted_news = site.data.news | sort: "year" | reverse %}
-    {% assign sorted_news = sorted_news | sort: "month" | reverse %}
+    {% assign sorted_news = site.data.news | sort: "date" | reverse %}
     {% assign latest_news = sorted_news | slice: 0, 5 %}
 
     {% assign grouped_news = latest_news | group_by: "year" %}
