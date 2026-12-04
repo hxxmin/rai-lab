@@ -1,4 +1,16 @@
 - year: 2026
+  title: 추론 지연을 고려한 VLA 행동 청크의 실행 감속비 결정
+  authors: 김병민, 이채민, 조해민
+  conf: ICROS-KROS 호남제주 그랜드 합동 학술대회
+  location: 전주, 대한민국
+  month: Dec
+- year: 2026
+  title: 지연된 확산 정책 행동 묶음의 SE(2) 팩터 그래프 기반 이어받기
+  authors: 조민주, 이채민, 조해민
+  conf: ICROS-KROS 호남제주 그랜드 합동 학술대회
+  location: 전주, 대한민국
+  month: Dec
+- year: 2026
   title: Implicit Scene 기반 인스턴스 객체 인식 결합 SLAM 프레임워크
   authors: 이채민, 조해민
   conf: 제21회 한국로봇종합학술대회
